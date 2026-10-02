@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomia de uma Página HTML5 - Parte 2</title>
+    
+    <!-- Carregando a fonte Inter do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div>
+                    <h1>Anatomia de uma Página HTML5</h1>
+                    <h2>Parte 2: Formulários e Texto</h2>
+                </div>
+                <nav>
+                    <a href="index.html">&larr; Voltar para Parte 1</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="card">
+            <h2>Aprofundando o Conhecimento</h2>
+            <p>Nesta segunda parte, exploramos tags essenciais para a interatividade (formulários) e para dar um significado ainda mais rico ao conteúdo textual.</p>
+        </div>
+
+        <section id="formularios">
+            <h3 class="section-title">Formulários Interativos: Coletando Dados</h3>
+            <div class="grid-container">
+                
+                <form class="form-container">
+                    <fieldset>
+                        <legend>Informações Pessoais</legend>
+                        
+                        <div class="form-group">
+                            <label for="nome" class="form-label">Nome Completo:</label>
+                            <input type="text" id="nome" name="nome" placeholder="Ex: Ana Silva" required class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nascimento" class="form-label">Data de Nascimento:</label>
+                            <input type="date" id="nascimento" name="nascimento" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                             <label for="curso" class="form-label">Curso de Interesse (com autocompletar):</label>
+                             <input list="cursos" id="curso" name="curso" class="form-input">
+                             <datalist id="cursos">
+                                 <option value="Desenvolvimento Web"></option>
+                                 <option value="Design UX/UI"></option>
+                                 <option value="Ciência de Dados"></option>
+                                 <option value="Marketing Digital"></option>
+                             </datalist>
+                        </div>
+                    </fieldset>
+
+                     <fieldset>
+                        <legend>Preferências</legend>
+
+                        <div class="form-group">
+                            <label for="area-foco" class="form-label">Área de Foco (com lista dropdown):</label>
+                            <select id="area-foco" name="area-foco" class="form-select">
+                                <option value="">Selecione uma opção</option>
+                                <option value="frontend">Front-end</option>
+                                <option value="backend">Back-end</option>
+                                <option value="fullstack">Full-stack</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <p class="form-paragraph">Nível de Experiência:</p>
+                            <div class="radio-group">
+                                <label><input type="radio" name="experiencia" value="iniciante"> Iniciante</label>
+                                <label><input type="radio" name="experiencia" value="intermediario"> Intermediário</label>
+                                <label><input type="radio" name="experiencia" value="avancado"> Avançado</label>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="form-paragraph">Tecnologias de Interesse:</p>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" name="tech" value="html"> HTML & CSS</label>
+                                <label><input type="checkbox" name="tech" value="js"> JavaScript</label>
+                                <label><input type="checkbox" name="tech" value="react"> React</label>
+                            </div>
+                        </div>
+                    </fieldset>
+                    
+                   
+                </form>
+
+                <aside class="tag-highlight">
+                    <p>O formulário agora combina múltiplos elementos: <code>&lt;datalist&gt;</code> para autocompletar, e <code>&lt;select&gt;</code> para uma lista fechada de opções.</p>
+                    <p>Para escolhas, usamos <code>&lt;input type="radio"&gt;</code> (escolha única) e <code>&lt;input type="checkbox"&gt;</code> (múltipla escolha).</p>
+                    <p>A tag <code>&lt;output&gt;</code> exibe dinamicamente o valor do <code>&lt;input type="range"&gt;</code>, criando uma experiência interativa.</p>
+                    <p>Note também os atributos <code>placeholder</code>, que exibe um texto de ajuda no campo, e <code>required</code>, que torna seu preenchimento obrigatório.</p>
+                </aside>
+            </div>
+        </section>
+
+</body>
+</html>
+
